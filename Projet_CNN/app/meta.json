@@ -1,0 +1,19 @@
+{
+  "classes": [
+    "t-shirt",
+    "pantalon",
+    "pull",
+    "robe",
+    "manteau",
+    "sandale",
+    "chemise",
+    "basket",
+    "sac",
+    "bottine"
+  ],
+  "moyenne": 0.28625404834747314,
+  "ecart_type": 0.35285139083862305,
+  "taille": 28,
+  "modele": "C",
+  "precision_test": 0.9495
+}
